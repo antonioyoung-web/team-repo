@@ -1,0 +1,21 @@
+.heading-row{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+    .heading-row {
+  display: flex;
+    justify-content: space-between;
+  align-items: center;
+}.heading-container {
+  display: flex;
+  justify-content: flex-start; 
+  gap: 20px;
+}
+body {
+  background-color: #fff7dd;
+    
+}
+h2 {
+  color: red;
+}
